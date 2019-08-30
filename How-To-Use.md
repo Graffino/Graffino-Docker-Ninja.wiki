@@ -15,6 +15,8 @@
 * Helpers & Mixins 
 * Linters & Formatters
 
+***
+
 ### First Steps
 
 Start by exploring the directory structure.

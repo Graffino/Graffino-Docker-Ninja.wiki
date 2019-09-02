@@ -70,7 +70,7 @@ Project styles use a modularized directory structure. You can read more on this 
 * **vendor** - Holds 3rd party code.
 * **app.scss** - Here's where all the stuff above is imported.
 
-When starting a new project you should begin by changing the variables in _base/variables.scss_.
+When starting a new project you should begin by changing the variables in _base/\_variables.scss_.
 
 ***
 
@@ -89,7 +89,7 @@ It also implements a module structure with auto init.
 ### Fonts
 
 Fonts need to be placed in _src/fonts_ in both _woff_ and _woff2_ formats.
-In _src/styles/base/_fonts.scss_ the fonts are loaded via the @font-face rule.
+In _src/styles/base/\_fonts.scss_ the fonts are loaded via the @font-face rule.
 Every font and weight added should be declared following the example provided there. 
 
 ***
@@ -176,7 +176,7 @@ For advanced use of this feature check out the library's [docs](https://github.c
 ### Responsive Typography
 
 For making this easy, Ninja uses [Typi](https://github.com/zellwk/typi).
-There's a SASS map named `$typi` in _src/styles/base/typography.scss_ where global typography variables tell Typi what `font-size` and `line-height` values to create at different media queries.
+There's a SASS map named `$typi` in _src/styles/base/\_typography.scss_ where global typography variables tell Typi what `font-size` and `line-height` values to create at different media queries.
 Typi can also be a helper for Vertical Rhythm.
 Check out this [guide](https://zellwk.com/blog/typi/) for a better understanding and advanced use.
 
@@ -219,14 +219,14 @@ Ninja comes with some useful helpers and mix-ins designed to make development fa
     * **.h-m-_side_-_space_** - Add padding to elements, _side_ should be the side's initial letter and _space_ should range from 0 to 100 in increments of 5. Example: `class="h-p-r-20"`
     * **.h-z-index-_index_** - Add z-index to elements, _index_ should range from 0 to 10.
 
-_For more helpers check out _src/styles/utils/_helpers.scss_
+_For more helpers check out _src/styles/utils/\_helpers.scss_
 
 * Mix-Ins
     * **rem(10px)** - Converts pixels to REM based on _$base-font-size_.
     * **em(10px)** - Converts pixels to EM based on _$base-font-size_.
     * **align-_x|y|xy_** - Aligns element relative to its parent.
  
-_For more mix-ins check out _src/styles/utils/_functions.scss_
+_For more mix-ins check out _src/styles/utils/\_functions.scss_
 
 ***
 

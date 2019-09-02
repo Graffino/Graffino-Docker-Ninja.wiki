@@ -1,4 +1,5 @@
 # Enter the Ninja
+![Ninja dancing](https://media.giphy.com/media/kdmdZpJUqlMiI/giphy.gif)
 
 This wiki is the main documentation for using **Ninja** to create dope websites.
 

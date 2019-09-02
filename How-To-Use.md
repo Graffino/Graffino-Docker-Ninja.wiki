@@ -11,7 +11,7 @@
 * [Lazy Loading](#lazy-loading)
 * [Responsive Typography](#responsive-typography)
 * [Easy Media Queries](#easy-media-queries)
-* Helpers & Mix-ins 
+* [Helpers & Mix-ins](#helpers--mix-ins) 
 * Linters & Formatters
 
 ***

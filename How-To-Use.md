@@ -215,9 +215,9 @@ Ninja comes with some useful helpers and mix-ins designed to make development fa
 * Helpers
     * **.h-responsive-image** - Make image responsive with it's container.
     * **.h-visually-hidden** - Hide element visually without removing it.
-    * **.h-m-{side}-{space}** - Add margins to elements, _side_ should be the side's initial letter and _space_ should range from 0 to 100 in increments of 5. Example: `class="h-m-b-10"`.
-    * **.h-m-{side}-{space}** - Add padding to elements, _side_ should be the side's initial letter and _space_ should range from 0 to 100 in increments of 5. Example: `class="h-p-r-20"`
-    * **.h-z-index-{index}** - Add z-index to elements, _index_ should range from 0 to 10.
+    * **.h-m-_side_-_space_** - Add margins to elements, _side_ should be the side's initial letter and _space_ should range from 0 to 100 in increments of 5. Example: `class="h-m-b-10"`.
+    * **.h-m-_side_-_space_** - Add padding to elements, _side_ should be the side's initial letter and _space_ should range from 0 to 100 in increments of 5. Example: `class="h-p-r-20"`
+    * **.h-z-index-_index_** - Add z-index to elements, _index_ should range from 0 to 10.
 
 _For more helpers check out _src/styles/utils/_helpers.scss_
 

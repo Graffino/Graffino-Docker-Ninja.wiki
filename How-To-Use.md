@@ -202,7 +202,7 @@ Example usage:
 ```
 
 Also, we provided a few visibility helper classes to show or hide elements based on screen size.
-`.hide-_breakpoint_-up`, `.hide-_breakpoint_-down`, `.show-_breakpoint_-up`, `.show-_breakpoint_-down`.
+<pre>.hide-<em>breakpoint</em>-up, .hide-<em>breakpoint</em>-down, .show-<em>breakpoint</em>-up, .show-<em>breakpoint</em>-down</pre>
 
 _Note: these helpers only work with breakpoints defined in the global SASS variables file._
 

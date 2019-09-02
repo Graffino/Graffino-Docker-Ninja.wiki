@@ -219,14 +219,14 @@ Ninja comes with some useful helpers and mix-ins designed to make development fa
     * **.h-m-_side_-_space_** - Add padding to elements, _side_ should be the side's initial letter and _space_ should range from 0 to 100 in increments of 5. Example: `class="h-p-r-20"`
     * **.h-z-index-_index_** - Add z-index to elements, _index_ should range from 0 to 10.
 
-_For more helpers check out _src/styles/utils/\_helpers.scss_
+For more helpers check out _src/styles/utils/\_helpers.scss_
 
 * Mix-Ins
     * **rem(10px)** - Converts pixels to REM based on _$base-font-size_.
     * **em(10px)** - Converts pixels to EM based on _$base-font-size_.
     * **align-_x|y|xy_** - Aligns element relative to its parent.
  
-_For more mix-ins check out _src/styles/utils/\_functions.scss_
+For more mix-ins check out _src/styles/utils/\_functions.scss_
 
 ***
 

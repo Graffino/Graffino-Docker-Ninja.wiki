@@ -12,7 +12,7 @@
 * [Responsive Typography](#responsive-typography)
 * [Easy Media Queries](#easy-media-queries)
 * [Helpers & Mix-ins](#helpers--mix-ins) 
-* Linters & Formatters
+* [Linters & Formatters](#linters--formatters)
 
 ***
 
@@ -229,4 +229,30 @@ For more helpers check out _src/styles/utils/\_helpers.scss_
 For more mix-ins check out _src/styles/utils/\_functions.scss_
 
 ***
+
+### Linters & Formatters
+
+Ninja uses [ESLint](https://eslint.org/) and [Stylelint](https://stylelint.io/) for linting and [Prettier](https://prettier.io) for code formatting.
+
+Their configs can be found in the root of the project. Feel free to configure it according to your preference.
+
+By default, it follows [JavaScript Standard Style](https://standardjs.com) for JS and [SASS Guidelines](https://sass-guidelin.es/) rules for SASS.
+
+For linting and formatting code use the following commands.
+
+```bash
+# Lint code
+yarn run lint
+```
+
+```bash
+# Format JavaScript
+yarn run fix-code
+```
+
+```bash
+# Format SASS
+yarn run fix-style
+```
+
 

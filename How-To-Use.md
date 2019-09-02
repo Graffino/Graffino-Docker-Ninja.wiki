@@ -7,11 +7,10 @@
 * [Fonts](#fonts)
 * [SVG Sprite](#svg-sprite)
 * [SVG Injection](#svg-injection)
-* Favicon Generation
-* Lazy Loading
-* Responsive Typography
-* Responsive Images
-* Easy Media Queries
+* [Favicon Generation](#favicon-generation)
+* [Lazy Loading](#lazy-loading)
+* [Responsive Typography](#responsive-typography)
+* [Easy Media Queries](#easy-media-queries)
 * Helpers & Mixins 
 * Linters & Formatters
 
@@ -120,3 +119,84 @@ SVGs can also be injected in the document individually. For this write just add 
 
 ***
 
+### Favicon Generation
+
+This is very simple using the [Favicon Webpack Plugin](https://github.com/jantimon/favicons-webpack-plugin), which automatically generates the website's icons. Just add a SVG or PNG named _favicon_ in the _src_ directory.
+
+### Lazy Loading
+
+Ninja uses this [LazyLoad library](https://github.com/verlok/lazyload) to load images/videos/iframes as they enter the viewport via the [IntersectionObserver](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) API.
+
+To use this feature just add the attribute `data-src` to your `img` tag.
+
+```html
+<img data-src="lazy.jpg" alt="Lazy Loaded image" />
+```
+
+This library also makes using low quality placeholders possible.
+
+```html
+<img src="lazy-lqip.jpg" data-src="lazy.jpg" alt="Lazy Loaded image with LQIP placeholder" />
+```
+
+For responsive images.
+
+```html
+<img alt="Lazy Loaded responsive image" class="lazy" 
+    data-src="lazy.jpg" 
+    data-srcset="lazy_400.jpg 400w, lazy_800.jpg 800w" 
+    data-sizes="100w" />
+```
+
+Use with `picture` tag.
+
+```html
+<picture>
+    <source 
+        media="(min-width: 1200px)" 
+        data-srcset="lazy_1200.jpg 1x, lazy_2400.jpg 2x">
+    <source 
+        media="(min-width: 800px)" 
+        data-srcset="lazy_800.jpg 1x, lazy_1600.jpg 2x">
+    <img alt="Lazy Loaded picture" class="lazy" 
+        data-src="lazy.jpg">
+</picture>
+```
+
+As a background-image.
+
+```html
+<div class="lazy" data-bg="url(lazy.jpg)"></div>
+```
+
+For advanced use of this feature check out the library's [docs](https://github.com/verlok/lazyload).
+
+***
+
+### Responsive Typography
+
+For making this easy, Ninja uses [Typi](https://github.com/zellwk/typi).
+There's a SASS map named `$typi` in _src/styles/base/typography.scss_ where global typography variables tell Typi what `font-size` and `line-height` values to create at different media queries.
+Typi can also be a helper for Vertical Rhythm.
+Check out this [guide](https://zellwk.com/blog/typi/) for a better understanding and advanced use.
+
+***
+
+### Easy Media Queries
+
+When building a responsive website, writing media queries can be a tedious process.
+So we built a set of SASS mix-ins for making this easier for us.
+They are pretty self-explanatory.
+`below()`, `between()` and `above()`, taking the breakpoint's name as a parameter.
+
+Example usage: 
+
+```SCSS
+.title {
+  text-align: center;
+  
+  @include below(tablet) {
+    text-align: left;
+  }
+}
+```  

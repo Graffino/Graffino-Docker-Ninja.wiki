@@ -266,7 +266,7 @@ For this all you need to do is add `data-component="validate"` to your form elem
 It will display error messages and the button will shake.
 
 Example:
-```
+```html
   <form class="form" novalidate method="post" data-component="validate">
     <div class="form__field">
       <input class="form__input" type="email" placeholder="email" required>

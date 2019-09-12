@@ -13,6 +13,8 @@
 * [Easy Media Queries](#easy-media-queries)
 * [Helpers & Mix-ins](#helpers--mix-ins) 
 * [Linters & Formatters](#linters--formatters)
+* [Form Validation](#form-validation)
+
 
 ***
 
@@ -255,4 +257,23 @@ yarn run fix-code
 yarn run fix-style
 ```
 
+***
+
+### Form Validation
+
+We use a tiny form-validation library called [Pristine](https://github.com/sha256/Pristine)
+For this all you need to do is add `data-component="validate"` to your form element.
+It will display error messages and the button will shake.
+
+Example:
+```
+  <form class="form" novalidate method="post" data-component="validate">
+    <div class="form__field">
+      <input class="form__input" type="email" placeholder="email" required>
+    </div>
+    <button class="button form__button" type="submit">
+      Submit
+    </button>
+  </form>
+```
 

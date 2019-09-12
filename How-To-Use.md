@@ -267,13 +267,13 @@ It will display error messages and the button will shake.
 
 Example:
 ```html
-  <form class="form" novalidate method="post" data-component="validate">
-    <div class="form__field">
-      <input class="form__input" type="email" placeholder="email" required>
-    </div>
-    <button class="button form__button" type="submit">
-      Submit
-    </button>
-  </form>
+<form class="form" novalidate method="post" data-component="validate">
+  <div class="form__field">
+    <input class="form__input" type="email" placeholder="email" required>
+  </div>
+  <button class="button form__button" type="submit">
+    Submit
+  </button>
+</form>
 ```
 

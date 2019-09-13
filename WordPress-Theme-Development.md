@@ -4,7 +4,7 @@ This feature was designed to be separate from the frontend stuff.
 * [Prerequisites](#prerequisites)
 * [First Steps](#first-steps)
 * [Theme Development](#theme-development)
-* Plugin Installation
+* [Plugin Installation](#plugin-installation)
 * Database Dump
 * Database Migration
 
@@ -55,3 +55,17 @@ For [CSS](https://github.com/Graffino/Ninja/wiki/How-To-Use#styles-structure) an
 To start the dev server run `yarn run wp`
 
 ***
+
+### Plugin Installation
+
+To install a WordPress plugin, first go to https://wpackagist.org/ and search for it, then install it like this
+
+```bash
+composer require wpackagist-plugin/plugin-name
+```
+
+***
+
+
+
+

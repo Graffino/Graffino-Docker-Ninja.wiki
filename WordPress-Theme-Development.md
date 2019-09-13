@@ -5,8 +5,8 @@ This feature was designed to be separate from the frontend stuff.
 * [First Steps](#first-steps)
 * [Theme Development](#theme-development)
 * [Plugin Installation](#plugin-installation)
-* Database Dump
-* Database Migration
+* [Database Dump](#database-dump)
+* [Database Migration](#database-migration)
 
 ***
 
@@ -65,6 +65,24 @@ composer require wpackagist-plugin/plugin-name
 ```
 
 ***
+
+### Database Dump
+
+We included a dump command so you have version control for your database.
+
+To do this run `yarn run wp-dump`
+
+Your migration will be stored in `wordpress/migrations` with its timestamp, and also the last one will also be saved as `latest`.
+
+***
+
+### Database Migration
+
+To do a migration, first change the `DB_MIGRATION` variable in your `.env` file to the name of the previously generated database migration, or just leave it to the default `latest`.
+Then run `yarn run wp-migrate`.
+
+
+
 
 
 

@@ -2,9 +2,8 @@ Ninja also includes a WordPress theme development workflow.
 This feature was designed to be separate from the frontend stuff.
 
 * [Prerequisites](#prerequisites)
-* First Steps
-* Installing WordPress
-* Theme Development
+* [First Steps](#first-steps)
+* [Theme Development](#theme-development)
 * Plugin Installation
 * Database Dump
 * Database Migration
@@ -44,7 +43,15 @@ For `THEME_URL`, you need to provide an existing virtual host and Browsersync wi
 After configuring the environment variables just run
 `yarn run wp-setup`
 
-This will install WordPress in the `dist-wp` directory.
+This will install WordPress in the `dist-wp` directory, create your database if it doesn't exist yet and setup the paths.
 
 ***
 
+### Theme Development
+
+The source code for the theme is in the `wordpress/theme` directory.
+For [CSS](https://github.com/Graffino/Ninja/wiki/How-To-Use#styles-structure) and [JS](https://github.com/Graffino/Ninja/wiki/How-To-Use#scripts-structure) just write them in the `src` directory as you would normally do developing a normal website.
+
+To start the dev server run `yarn run wp`
+
+***

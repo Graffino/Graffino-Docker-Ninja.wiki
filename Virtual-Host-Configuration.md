@@ -1,6 +1,6 @@
 Example of Apache Virtual Host Configuration
 
-```
+```apacheconf
 <VirtualHost *:80>
     ServerAdmin webmaster@localhost
     ServerName _name.domain.dev_

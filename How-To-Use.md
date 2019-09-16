@@ -244,16 +244,17 @@ By default, it follows [JavaScript Standard Style](https://standardjs.com) for J
 For linting and formatting code use the following commands.
 
 ```bash
-# Lint code
-yarn run lint
+# Lint JavaScript
+yarn run lint-code
+
+# Lint SASS
+yarn run lint-style
 ```
 
 ```bash
 # Format JavaScript
 yarn run fix-code
-```
 
-```bash
 # Format SASS
 yarn run fix-style
 ```

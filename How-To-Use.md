@@ -283,7 +283,7 @@ Example:
 ### Dev Server
 
 Running the `yarn run dev` command will start a development server.
-The default host is **localhost:4200**, but you can configure this in `webpack.dev.js`, plus a lot of other [configuration options](https://webpack.js.org/configuration/dev-server/).
+The default host is **http://localhost:4200/**, but you can configure this in `webpack.dev.js`, plus a lot of other [configuration options](https://webpack.js.org/configuration/dev-server/).
 You can also have a Virtual Host proxied to the dev server.
 A configuration example can be found [here](https://github.com/Graffino/Ninja/wiki/Virtual-Host-Configuration).
 

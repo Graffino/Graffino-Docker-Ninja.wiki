@@ -3,21 +3,21 @@ Example of Apache Virtual Host Configuration
 ```apacheconf
 <VirtualHost *:80>
     ServerAdmin webmaster@localhost
-    ServerName _name.domain.dev_
-    ServerAlias _name.domain.dev_
-    DocumentRoot _/path/to/dist/_
+    ServerName name.domain.dev
+    ServerAlias name.domain.dev
+    DocumentRoot /path/to/dist/
 
     <Directory />
         AllowOverride All
     </Directory>
-    <Directory _/path/to/dist_>
+    <Directory /path/to/dist>
         Options Indexes FollowSymLinks MultiViews
         AllowOverride all
         Require all granted
     </Directory>
-    ErrorLog /var/log/apache2/_name.domain.dev_-error.log
+    ErrorLog /var/log/apache2/name.domain.dev-error.log
     LogLevel error
-    CustomLog /var/log/apache2/_name.domain.dev_-access.log combined
+    CustomLog /var/log/apache2/name.domain.dev-access.log combined
 </VirtualHost>
 
 
@@ -25,7 +25,7 @@ Example of Apache Virtual Host Configuration
     ServerAdmin webmaster@localhost
     ServerName name.domain.dev
     ServerAlias name.domain.dev
-    DocumentRoot _/path/to/dist_
+    DocumentRoot /path/to/dist
 
     ProxyPreserveHost On
     ProxyPass / http://localhost:4200/
@@ -33,19 +33,19 @@ Example of Apache Virtual Host Configuration
     SSLProxyEngine on
 
     SSLEngine on
-        SSLCertificateFile _/path/to/certs/cert.pem_
-        SSLCertificateKeyFile _/path/to/certs/privkey.pem_
+        SSLCertificateFile /path/to/certs/cert.pem
+        SSLCertificateKeyFile /path/to/certs/privkey.pem
 
     <Directory />
         AllowOverride All
     </Directory>
-    <Directory _/path/to/dist_>
+    <Directory /path/to/dist>
         Options Indexes FollowSymLinks MultiViews
         AllowOverride all
         Require all granted
     </Directory>
-    ErrorLog /var/log/apache2/_name.domain.dev_-error.log
+    ErrorLog /var/log/apache2/name.domain.dev-error.log
     LogLevel error
-    CustomLog /var/log/apache2/_name.domain.dev_-access.log combined
+    CustomLog /var/log/apache2/name.domain.dev-access.log combined
 </VirtualHost>
 ```

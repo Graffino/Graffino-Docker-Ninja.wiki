@@ -292,3 +292,5 @@ A configuration example can be found [here](https://github.com/Graffino/Ninja/wi
 
 When your website is ready for deployment, use the `yarn run build` command.
 It will create a `dist` folder where you will find all your assets compressed and optimized.
+
+***

@@ -35,10 +35,14 @@ DB_PASSWORD =
 
 DB_MIGRATION = latest
 
+PLUGIN_ACF_KEY =
+
 DEBUG = true
 ```
 
 For `THEME_URL`, you need to provide an existing virtual host and Browsersync will wrap it with a proxy URL to view your website.
+
+For `PLUGIN_ACF_KEY`, you need to provide a license for [Advanced Custom Fields](https://www.advancedcustomfields.com) plugin. It will install automatically. If you don't need it, you may remove it from `composer.json`.
 
 After configuring the environment variables just run
 `yarn run wp-setup`
@@ -64,6 +68,8 @@ To install a WordPress plugin, first go to https://wpackagist.org/ and search fo
 composer require wpackagist-plugin/plugin-name
 ```
 
+Private (Premium) plugin support is available via [Private Composer Installer](https://github.com/ffraenz/private-composer-installer). This way, you can a premium plugin via Composer, and store its license code in the .env file. This way your license is not exposed.
+
 ***
 
 ### Database Dump
@@ -80,7 +86,6 @@ Your migration will be stored in `wordpress/migrations` with its timestamp, and 
 
 To do a migration, first change the `DB_MIGRATION` variable in your `.env` file to the name of the previously generated database migration, or just leave it to the default `latest`.
 Then run `yarn run wp-migrate`.
-
 
 
 

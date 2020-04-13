@@ -122,9 +122,6 @@ SVGs can also be injected in the document individually. For this write just add 
 
 ***
 
-### Favicon Generation
-
-This is very simple using the [Favicon Webpack Plugin](https://github.com/jantimon/favicons-webpack-plugin), which automatically generates the website's icons. Just add a SVG or PNG named _favicon_ in the _src_ directory.
 
 ### Lazy Loading
 
@@ -245,18 +242,18 @@ For linting and formatting code use the following commands.
 
 ```bash
 # Lint JavaScript
-yarn run lint-code
+yarn run lint:js
 
 # Lint SASS
-yarn run lint-style
+yarn run lint:scss
 ```
 
 ```bash
 # Format JavaScript
-yarn run fix-code
+yarn run fix:js
 
 # Format SASS
-yarn run fix-style
+yarn run fix:scss
 ```
 
 ***

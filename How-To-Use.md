@@ -17,7 +17,6 @@
 * [Dev Server](#dev-server)
 * [Deployment](#deployment)
 * [Testing](#testing) - Not yet documented
-* [Wordpress](#testing) - Not yet documented
 
 ***
 

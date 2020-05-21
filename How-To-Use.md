@@ -132,6 +132,8 @@ Here you can also check favicons and how they actually look on a live website.
 
 After generating them copy all to _/src/static_
 
+***
+
 ### Lazy Loading
 
 Ninja uses this [LazyLoad library](https://github.com/verlok/lazyload) to load images/videos/iframes as they enter the viewport via the [IntersectionObserver](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) API.

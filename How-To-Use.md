@@ -296,6 +296,8 @@ The default host is **http://localhost:4200/**, but you can configure this in `w
 You can also have a Virtual Host proxied to the dev server.
 A configuration example can be found [here](https://github.com/Graffino/Ninja/wiki/Virtual-Host-Configuration).
 
+***
+
 ### Deployment
 
 When your website is ready for deployment, use the `yarn run build` command.

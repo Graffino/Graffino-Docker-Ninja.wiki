@@ -89,6 +89,8 @@ Your migration will be stored in `wordpress/migrations` with its timestamp, and 
 To do a migration, first change the `DB_MIGRATION` variable in your `.env` file to the name of the previously generated database migration, or just leave it to the default `latest`.
 Then run `yarn run wp:db:migrate`.
 
+***
+
 ### Sprite Icons
 
 To use an icon from the spritesheet in the theme just insert this snippet.

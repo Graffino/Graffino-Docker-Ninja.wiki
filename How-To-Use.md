@@ -123,6 +123,14 @@ SVGs can also be injected in the document individually. For this write just add 
 
 ***
 
+### Favicon Generation
+
+More info about favicons and what can be done with them [here](https://css-tricks.com/svg-favicons-and-all-the-fun-things-we-can-do-with-them/).
+
+You can use this [tool](https://realfavicongenerator.net/) to generate all icon types and sizes from a SVG.
+Here you can also check favicons and how they actually look on a live website.
+
+After generating them copy all to _/src/static_
 
 ### Lazy Loading
 
